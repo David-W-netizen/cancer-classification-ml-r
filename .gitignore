@@ -1,0 +1,10 @@
+.Rproj.user/
+.Rhistory
+.RData
+.Rdata
+*.html
+analysis/*_cache/
+analysis/*_files/
+.DS_Store
+Thumbs.db
+desktop.ini
